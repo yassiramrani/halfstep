@@ -1,0 +1,76 @@
+{
+  "seed": 20261220,
+  "classesPerMix": 100,
+  "size": 12,
+  "budget": 7,
+  "mixes": {
+    "mixed": {
+      "mean": {
+        "correct": 397,
+        "falseSuggestion": 3,
+        "unresolved": 800,
+        "questions": 700,
+        "minorityCorrect": 0
+      },
+      "balanced": {
+        "correct": 397,
+        "falseSuggestion": 1,
+        "unresolved": 802,
+        "questions": 700,
+        "minorityCorrect": 0
+      },
+      "differentRounds": 236
+    },
+    "skewed": {
+      "mean": {
+        "correct": 478,
+        "falseSuggestion": 0,
+        "unresolved": 722,
+        "questions": 700,
+        "minorityCorrect": 163
+      },
+      "balanced": {
+        "correct": 478,
+        "falseSuggestion": 0,
+        "unresolved": 722,
+        "questions": 700,
+        "minorityCorrect": 163
+      },
+      "differentRounds": 206
+    },
+    "guessing": {
+      "mean": {
+        "correct": 0,
+        "falseSuggestion": 2,
+        "unresolved": 1198,
+        "questions": 700,
+        "minorityCorrect": 0
+      },
+      "balanced": {
+        "correct": 0,
+        "falseSuggestion": 2,
+        "unresolved": 1198,
+        "questions": 700,
+        "minorityCorrect": 0
+      },
+      "differentRounds": 372
+    },
+    "switching": {
+      "mean": {
+        "correct": 14,
+        "falseSuggestion": 35,
+        "unresolved": 1151,
+        "questions": 700,
+        "minorityCorrect": 0
+      },
+      "balanced": {
+        "correct": 15,
+        "falseSuggestion": 28,
+        "unresolved": 1157,
+        "questions": 700,
+        "minorityCorrect": 0
+      },
+      "differentRounds": 200
+    }
+  }
+}

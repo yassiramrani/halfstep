@@ -1,0 +1,6 @@
+node_modules/
+review/
+.env*
+*.log
+halfstep-aggregate*.json
+halfstep-simulation*.json
